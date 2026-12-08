@@ -1,0 +1,50 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1920px; height: 1080px; background: #0b1220; color: #e6edf3;
+  font-family: 'DejaVu Sans', 'Noto Sans', sans-serif; overflow: hidden; }
+.wrap { padding: 56px 72px; height: 100%; display: flex; flex-direction: column; }
+h1 { font-size: 46px; color: #fff; letter-spacing: -0.5px; }
+h1 .accent { color: #58a6ff; }
+.sub { font-size: 22px; color: #8b949e; margin-top: 10px; }
+.badge { display: inline-block; padding: 4px 14px; border-radius: 999px;
+  font-size: 19px; font-weight: 700; }
+.b-watch { background: #1f6feb; color: #fff; }
+.b-neutral { background: #30363d; color: #e6edf3; }
+.b-weak { background: #9e6a03; color: #fff; }
+.b-rejected { background: #da3633; color: #fff; }
+table { width: 100%; border-collapse: collapse; margin-top: 34px; font-size: 25px; }
+th { text-align: left; color: #8b949e; font-size: 20px; text-transform: uppercase;
+  letter-spacing: 1px; padding: 12px 16px; border-bottom: 2px solid #30363d; }
+td { padding: 17px 16px; border-bottom: 1px solid #21262d; }
+tr.hl td { background: rgba(88,166,255,0.08); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pos { color: #3fb950; } .neg { color: #f85149; }
+.score { font-weight: 800; font-size: 30px; }
+.footer { margin-top: auto; font-size: 20px; color: #8b949e;
+  border-top: 1px solid #30363d; padding-top: 18px; }
+.footer b { color: #e6edf3; }
+.note { background: #161b22; border: 1px solid #30363d; border-left: 4px solid #d29922;
+  border-radius: 8px; padding: 18px 22px; font-size: 21px; color: #e6edf3; margin-top: 26px; line-height: 1.5; }
+.bar { height: 16px; background: #21262d; border-radius: 8px; overflow: hidden; }
+.bar > div { height: 100%; background: #58a6ff; }
+.bar.low > div { background: #d29922; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 48px; margin-top: 28px; }
+.kv { font-size: 24px; line-height: 1.45; }
+.kv .k { color: #8b949e; font-size: 19px; text-transform: uppercase; letter-spacing: 1px; }
+.kv .v { font-weight: 700; color: #fff; }
+.warn { color: #f0883e; }
+h2 { font-size: 30px; margin-top: 30px; color: #fff; }
+.term { background: #0d1117; border: 1px solid #30363d; border-radius: 12px;
+  padding: 28px 32px; margin-top: 30px; font-family: 'DejaVu Sans Mono', monospace;
+  font-size: 21px; line-height: 1.65; color: #c9d1d9; flex: 1; overflow: hidden; }
+.term .prompt { color: #3fb950; }
+.term .cmd { color: #e6edf3; }
+.term .ok { color: #3fb950; }
+.term .warnline { color: #d29922; }
+</style></head>
+<body><div class="wrap">
+<h1>Longtail Scout <span class="accent">— live scan</span></h1>
+<div class="sub">python3 -m scout.run --scan · GeckoTerminal + CoinGecko + Solana RPC · 2026-12-08 14:30 UTC</div>
+<div class="term"><div><span class="prompt">$ </span><span class="cmd">python3 -m scout.run --scan</span></div><div class="">[scout] CoinGecko key: not set (public tier, keyless)</div><div class="">[scan] fetching trending + new Solana pools (GeckoTerminal)…</div><div class="">[scan] 10 candidates</div><div class="">[scan] enriching: token batch, pool detail, Solana RPC authority checks…</div><div class="">[geckoterminal] 429 on /networks/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr; backing off 60s and retrying once</div><div class="">[geckoterminal] 429 on /networks/solana/pools/Ci3ksRLQ7qpjEQA3u5Zdh8u1TAzL3vKV3dr9JNXafQBq; backing off 60s and retrying once</div><div class="">[scan] solana-ecosystem median 24h change: +0.0%</div><div class="">[scan] ranked 5, rejected 5</div><div class="ok">  #1   SANTAHAT   93.4  WATCH</div><div class="ok">  #2      Poppy   91.3  WATCH</div><div class="ok">  #3  BITCOINER   75.6  WATCH</div><div class="ok">  #4       Blip   71.3  WATCH</div><div class="">  #5    CLAUDIA   69.6  NEUTRAL</div><div class="">  ✗      FERSPE  REJECTED — Pool only 3 min old with no liquidity-lock signal</div><div class="">  ✗         HDG  REJECTED — Pool only 3 min old with no liquidity-lock signal</div><div class="">  ✗     CHRONOS  REJECTED — Pool only 4 min old with no liquidity-lock signal</div><div class="">  ✗       $LOAD  REJECTED — Pool only 4 min old with no liquidity-lock signal</div><div class="">  ✗      QDGOLD  REJECTED — Pool only 4 min old with no liquidity-lock signal</div><div class="ok">[scan] wrote out/watchlist.md and out/watchlist.json (+ memos in out/memos/)</div></div>
+<div class="footer">Real terminal output from the scan that produced this watchlist · <b>Data by CoinGecko</b></div>
+</div></body></html>

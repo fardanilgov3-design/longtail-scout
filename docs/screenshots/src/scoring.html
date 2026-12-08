@@ -1,0 +1,66 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1920px; height: 1080px; background: #0b1220; color: #e6edf3;
+  font-family: 'DejaVu Sans', 'Noto Sans', sans-serif; overflow: hidden; }
+.wrap { padding: 56px 72px; height: 100%; display: flex; flex-direction: column; }
+h1 { font-size: 46px; color: #fff; letter-spacing: -0.5px; }
+h1 .accent { color: #58a6ff; }
+.sub { font-size: 22px; color: #8b949e; margin-top: 10px; }
+.badge { display: inline-block; padding: 4px 14px; border-radius: 999px;
+  font-size: 19px; font-weight: 700; }
+.b-watch { background: #1f6feb; color: #fff; }
+.b-neutral { background: #30363d; color: #e6edf3; }
+.b-weak { background: #9e6a03; color: #fff; }
+.b-rejected { background: #da3633; color: #fff; }
+table { width: 100%; border-collapse: collapse; margin-top: 34px; font-size: 25px; }
+th { text-align: left; color: #8b949e; font-size: 20px; text-transform: uppercase;
+  letter-spacing: 1px; padding: 12px 16px; border-bottom: 2px solid #30363d; }
+td { padding: 17px 16px; border-bottom: 1px solid #21262d; }
+tr.hl td { background: rgba(88,166,255,0.08); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pos { color: #3fb950; } .neg { color: #f85149; }
+.score { font-weight: 800; font-size: 30px; }
+.footer { margin-top: auto; font-size: 20px; color: #8b949e;
+  border-top: 1px solid #30363d; padding-top: 18px; }
+.footer b { color: #e6edf3; }
+.note { background: #161b22; border: 1px solid #30363d; border-left: 4px solid #d29922;
+  border-radius: 8px; padding: 18px 22px; font-size: 21px; color: #e6edf3; margin-top: 26px; line-height: 1.5; }
+.bar { height: 16px; background: #21262d; border-radius: 8px; overflow: hidden; }
+.bar > div { height: 100%; background: #58a6ff; }
+.bar.low > div { background: #d29922; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 48px; margin-top: 28px; }
+.kv { font-size: 24px; line-height: 1.45; }
+.kv .k { color: #8b949e; font-size: 19px; text-transform: uppercase; letter-spacing: 1px; }
+.kv .v { font-weight: 700; color: #fff; }
+.warn { color: #f0883e; }
+h2 { font-size: 30px; margin-top: 30px; color: #fff; }
+.term { background: #0d1117; border: 1px solid #30363d; border-radius: 12px;
+  padding: 28px 32px; margin-top: 30px; font-family: 'DejaVu Sans Mono', monospace;
+  font-size: 21px; line-height: 1.65; color: #c9d1d9; flex: 1; overflow: hidden; }
+.term .prompt { color: #3fb950; }
+.term .cmd { color: #e6edf3; }
+.term .ok { color: #3fb950; }
+.term .warnline { color: #d29922; }
+</style></head>
+<body><div class="wrap">
+<h1>How Longtail Scout <span class="accent">scores</span></h1>
+<div class="sub">Transparent 0–100 score · five sub-scores · red-flag vetoes · no black box</div>
+<table><tr><th>Sub-score</th><th style="text-align:right">Weight</th><th>Inputs (all from CoinGecko)</th></tr>
+<tr><td><b>Liquidity</b></td><td class="num">25</td><td>USD liquidity, liquidity / FDV ratio, 24h volume</td></tr>
+<tr><td><b>Momentum</b></td><td class="num">20</td><td>24h / 6h price change vs category median, buy / sell balance</td></tr>
+<tr><td><b>Holder health</b></td><td class="num">20</td><td>Holder count, top-10 holder share, holder growth</td></tr>
+<tr><td><b>Security</b></td><td class="num">25</td><td>Mint / freeze authority (Solana RPC), pool age, locked liquidity</td></tr>
+<tr><td><b>Novelty</b></td><td class="num">10</td><td>Pool age, new-pool signal, category freshness</td></tr></table>
+<h2>Red-flag vetoes — a vetoed token is REJECTED, never ranked</h2>
+<ul style="font-size:24px;margin:14px 0 0 28px;line-height:1.7">
+<li>Live mint authority + liquidity &lt; $10,000</li>
+<li>Top-10 holders own &gt; 80% (when holder data is available)</li>
+<li>Honeypot / cannot-sell flag</li>
+<li>Pool younger than 1 hour with no liquidity-lock signal</li></ul>
+<div class="note">In this scan holder data was <b>unavailable keyless</b>, so the 20 holder
+points were redistributed: Liquidity 31.25 · Momentum 25.00 · Security 31.25 ·
+Novelty 12.50. Security is capped at 30 when mint/freeze authority is
+unverified. <b>5 token(s) were vetoed in this run</b> — all for
+pools under 1 hour old with no lock signal.</div>
+<div class="footer">scout/score.py — every rule is code, every figure is sourced · <b>Data by CoinGecko</b></div>
+</div></body></html>

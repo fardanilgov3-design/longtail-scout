@@ -1,0 +1,78 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1920px; height: 1080px; background: #0b1220; color: #e6edf3;
+  font-family: 'DejaVu Sans', 'Noto Sans', sans-serif; overflow: hidden; }
+.wrap { padding: 56px 72px; height: 100%; display: flex; flex-direction: column; }
+h1 { font-size: 46px; color: #fff; letter-spacing: -0.5px; }
+h1 .accent { color: #58a6ff; }
+.sub { font-size: 22px; color: #8b949e; margin-top: 10px; }
+.badge { display: inline-block; padding: 4px 14px; border-radius: 999px;
+  font-size: 19px; font-weight: 700; }
+.b-watch { background: #1f6feb; color: #fff; }
+.b-neutral { background: #30363d; color: #e6edf3; }
+.b-weak { background: #9e6a03; color: #fff; }
+.b-rejected { background: #da3633; color: #fff; }
+table { width: 100%; border-collapse: collapse; margin-top: 34px; font-size: 25px; }
+th { text-align: left; color: #8b949e; font-size: 20px; text-transform: uppercase;
+  letter-spacing: 1px; padding: 12px 16px; border-bottom: 2px solid #30363d; }
+td { padding: 17px 16px; border-bottom: 1px solid #21262d; }
+tr.hl td { background: rgba(88,166,255,0.08); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pos { color: #3fb950; } .neg { color: #f85149; }
+.score { font-weight: 800; font-size: 30px; }
+.footer { margin-top: auto; font-size: 20px; color: #8b949e;
+  border-top: 1px solid #30363d; padding-top: 18px; }
+.footer b { color: #e6edf3; }
+.note { background: #161b22; border: 1px solid #30363d; border-left: 4px solid #d29922;
+  border-radius: 8px; padding: 18px 22px; font-size: 21px; color: #e6edf3; margin-top: 26px; line-height: 1.5; }
+.bar { height: 16px; background: #21262d; border-radius: 8px; overflow: hidden; }
+.bar > div { height: 100%; background: #58a6ff; }
+.bar.low > div { background: #d29922; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 48px; margin-top: 28px; }
+.kv { font-size: 24px; line-height: 1.45; }
+.kv .k { color: #8b949e; font-size: 19px; text-transform: uppercase; letter-spacing: 1px; }
+.kv .v { font-weight: 700; color: #fff; }
+.warn { color: #f0883e; }
+h2 { font-size: 30px; margin-top: 30px; color: #fff; }
+.term { background: #0d1117; border: 1px solid #30363d; border-radius: 12px;
+  padding: 28px 32px; margin-top: 30px; font-family: 'DejaVu Sans Mono', monospace;
+  font-size: 21px; line-height: 1.65; color: #c9d1d9; flex: 1; overflow: hidden; }
+.term .prompt { color: #3fb950; }
+.term .cmd { color: #e6edf3; }
+.term .ok { color: #3fb950; }
+.term .warnline { color: #d29922; }
+</style></head>
+<body><div class="wrap">
+<h1>Longtail Scout <span class="accent">— Daily Watchlist</span></h1>
+<div class="sub">Solana long-tail scan · 2026-12-08 14:30 UTC · 5 ranked · 5 rejected by red-flag veto · Data by CoinGecko</div>
+<table><tr><th>#</th><th>Token</th><th>Score</th><th>Verdict</th>
+<th style="text-align:right">Price</th><th style="text-align:right">Liquidity</th>
+<th style="text-align:right">24h</th></tr>
+<tr class="hl"><td class="num">1</td>
+<td><b>SANTAHAT</b> <span style="color:#8b949e">Santa Hat</span></td>
+<td class="score">93.4</td><td><span class="badge b-watch">WATCH</span></td>
+<td class="num">$0.0001954439007</td><td class="num">$20,647</td>
+<td class="num"><span class="pos">+757.5%</span></td></tr><tr><td class="num">2</td>
+<td><b>Poppy</b> <span style="color:#8b949e">Justice For Poppy</span></td>
+<td class="score">91.3</td><td><span class="badge b-watch">WATCH</span></td>
+<td class="num">$0.0002959008292</td><td class="num">$23,485</td>
+<td class="num"><span class="pos">+1,135.4%</span></td></tr><tr><td class="num">3</td>
+<td><b>BITCOINER</b> <span style="color:#8b949e">Bitcoiner</span></td>
+<td class="score">75.6</td><td><span class="badge b-watch">WATCH</span></td>
+<td class="num">$0.0001335195726</td><td class="num">$19,813</td>
+<td class="num"><span class="neg">-57.8%</span></td></tr><tr><td class="num">4</td>
+<td><b>Blip</b> <span style="color:#8b949e">Blip</span></td>
+<td class="score">71.3</td><td><span class="badge b-watch">WATCH</span></td>
+<td class="num">$0.0001782729717</td><td class="num">$28,180</td>
+<td class="num"><span class="neg">-54.6%</span></td></tr><tr><td class="num">5</td>
+<td><b>CLAUDIA</b> <span style="color:#8b949e">Claudia</span></td>
+<td class="score">69.6</td><td><span class="badge b-neutral">NEUTRAL</span></td>
+<td class="num">$0.0122</td><td class="num">$342,038</td>
+<td class="num"><span class="pos">+6.5%</span></td></tr></table>
+<h2>Rejected (red-flag veto — not ranked)</h2>
+<ul style="font-size:23px;margin:14px 0 0 28px;line-height:1.5"><li style='margin:6px 0'><b>FERSPE</b> — Pool only 3 min old with no liquidity-lock signal</li><li style='margin:6px 0'><b>HDG</b> — Pool only 3 min old with no liquidity-lock signal</li><li style='margin:6px 0'><b>CHRONOS</b> — Pool only 4 min old with no liquidity-lock signal</li><li style='margin:6px 0'><b>$LOAD</b> — Pool only 4 min old with no liquidity-lock signal</li><li style='margin:6px 0'><b>QDGOLD</b> — Pool only 4 min old with no liquidity-lock signal</li></ul>
+<div class="note">⚠ Holder health: <b>unavailable — not scored</b> (no reliable keyless holder
+source). Its 20 points were redistributed proportionally across the other four
+sub-scores. Mint/freeze authority: <b>verified revoked for all 5 ranked tokens</b> — Solana RPC read the mint accounts live this run.</div>
+<div class="footer">Longtail Scout · heuristic screen, not investment advice · <b>Data by CoinGecko</b></div>
+</div></body></html>

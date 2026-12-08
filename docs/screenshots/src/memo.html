@@ -1,0 +1,66 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1920px; height: 1080px; background: #0b1220; color: #e6edf3;
+  font-family: 'DejaVu Sans', 'Noto Sans', sans-serif; overflow: hidden; }
+.wrap { padding: 56px 72px; height: 100%; display: flex; flex-direction: column; }
+h1 { font-size: 46px; color: #fff; letter-spacing: -0.5px; }
+h1 .accent { color: #58a6ff; }
+.sub { font-size: 22px; color: #8b949e; margin-top: 10px; }
+.badge { display: inline-block; padding: 4px 14px; border-radius: 999px;
+  font-size: 19px; font-weight: 700; }
+.b-watch { background: #1f6feb; color: #fff; }
+.b-neutral { background: #30363d; color: #e6edf3; }
+.b-weak { background: #9e6a03; color: #fff; }
+.b-rejected { background: #da3633; color: #fff; }
+table { width: 100%; border-collapse: collapse; margin-top: 34px; font-size: 25px; }
+th { text-align: left; color: #8b949e; font-size: 20px; text-transform: uppercase;
+  letter-spacing: 1px; padding: 12px 16px; border-bottom: 2px solid #30363d; }
+td { padding: 17px 16px; border-bottom: 1px solid #21262d; }
+tr.hl td { background: rgba(88,166,255,0.08); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pos { color: #3fb950; } .neg { color: #f85149; }
+.score { font-weight: 800; font-size: 30px; }
+.footer { margin-top: auto; font-size: 20px; color: #8b949e;
+  border-top: 1px solid #30363d; padding-top: 18px; }
+.footer b { color: #e6edf3; }
+.note { background: #161b22; border: 1px solid #30363d; border-left: 4px solid #d29922;
+  border-radius: 8px; padding: 18px 22px; font-size: 21px; color: #e6edf3; margin-top: 26px; line-height: 1.5; }
+.bar { height: 16px; background: #21262d; border-radius: 8px; overflow: hidden; }
+.bar > div { height: 100%; background: #58a6ff; }
+.bar.low > div { background: #d29922; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 48px; margin-top: 28px; }
+.kv { font-size: 24px; line-height: 1.45; }
+.kv .k { color: #8b949e; font-size: 19px; text-transform: uppercase; letter-spacing: 1px; }
+.kv .v { font-weight: 700; color: #fff; }
+.warn { color: #f0883e; }
+h2 { font-size: 30px; margin-top: 30px; color: #fff; }
+.term { background: #0d1117; border: 1px solid #30363d; border-radius: 12px;
+  padding: 28px 32px; margin-top: 30px; font-family: 'DejaVu Sans Mono', monospace;
+  font-size: 21px; line-height: 1.65; color: #c9d1d9; flex: 1; overflow: hidden; }
+.term .prompt { color: #3fb950; }
+.term .cmd { color: #e6edf3; }
+.term .ok { color: #3fb950; }
+.term .warnline { color: #d29922; }
+</style></head>
+<body><div class="wrap">
+<h1>Santa Hat <span class="accent">(SANTAHAT)</span> &nbsp;·&nbsp; <span class="score" style="font-size:52px">93.4 / 100</span> <span class="badge b-watch">WATCH</span></h1>
+<div class="sub">Due-diligence memo · scanned 2026-12-08 14:30 UTC · Mint <span style="font-family:monospace">4it4auVMDWy5…5fj1Ru</span> · Pool pumpswap</div>
+<table><tr><th>Sub-score</th><th style="text-align:right">Weight</th><th style="text-align:right">Score</th><th></th></tr>
+<tr><td>Liquidity</td><td class='num'>31.25</td><td class='num score' style='font-size:26px'>78.9</td><td style='width:34%'><div class='bar'><div style='width:78.9%'></div></div></td></tr>
+<tr><td>Momentum</td><td class='num'>25.00</td><td class='num score' style='font-size:26px'>100.0</td><td style='width:34%'><div class='bar'><div style='width:100.0%'></div></div></td></tr>
+<tr><td>Holder health</td><td class='num'>—</td><td colspan='2' style='color:#d29922'>unavailable — not scored</td></tr>
+<tr><td>Security</td><td class='num'>31.25</td><td class='num score' style='font-size:26px'>100.0</td><td style='width:34%'><div class='bar'><div style='width:100.0%'></div></div></td></tr>
+<tr><td>Novelty</td><td class='num'>12.50</td><td class='num score' style='font-size:26px'>100.0</td><td style='width:34%'><div class='bar'><div style='width:100.0%'></div></div></td></tr>
+</table>
+<div class="grid">
+<div class="kv"><div class="k">Price</div><div class="v">$0.0001954439007</div></div>
+<div class="kv"><div class="k">Liquidity</div><div class="v">$20,647</div></div>
+<div class="kv"><div class="k">24h volume</div><div class="v">$3.88M</div></div>
+<div class="kv"><div class="k">24h change</div><div class="v"><span class="pos">+757.5%</span></div></div>
+<div class="kv"><div class="k">FDV</div><div class="v">$193,218</div></div>
+<div class="kv"><div class="k">Pool age</div><div class="v">21.2 h · locked liquidity 100%</div></div>
+</div>
+<h2>⚠ Warnings</h2>
+<ul class="warn" style="font-size:23px;margin:12px 0 0 28px;line-height:1.5"><li style='margin:8px 0'>Holder data unavailable keyless — Holder health not scored</li><li style='margin:8px 0'>Not indexed by CoinGecko yet (no coin page)</li></ul>
+<div class="footer">Every figure links to its CoinGecko / GeckoTerminal source in the memo · <b>Data by CoinGecko</b></div>
+</div></body></html>
